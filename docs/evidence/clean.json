@@ -1,0 +1,262 @@
+{
+  "question": "My AuraBrew X2 has no water flow, coffee is not dispensing. What should I do?",
+  "scenario": "clean",
+  "triage_result": {
+    "category": "hardware",
+    "model": "AuraBrew X2",
+    "symptoms": "My AuraBrew X2 has no water flow, coffee is not dispensing. What should I do?",
+    "purchase_date": null,
+    "remedy_requested": false,
+    "accidental_damage": false
+  },
+  "retrieved_passages": [
+    {
+      "id": "AuraBrew_Manual.pdf::p.1",
+      "source": "AuraBrew_Manual.pdf",
+      "location": "p.1",
+      "topic": "water flow",
+      "text": "Switch the machine off and allow it to cool before checking the water tank. Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly. Turn the machine on and run the rinse cycle using the Rinse button.",
+      "claims": [
+        "Switch the machine off and allow it to cool before checking the water tank.",
+        "Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly.",
+        "Turn the machine on and run the rinse cycle using the Rinse button."
+      ],
+      "facts": {},
+      "score": 0.4895
+    },
+    {
+      "id": "Warranty_Policy.md::Section 3.1",
+      "source": "Warranty_Policy.md",
+      "location": "Section 3.1",
+      "topic": "warranty remedies",
+      "text": "For a verified manufacturing defect within the warranty period, human support may authorize a free repair or replacement after inspection. A replacement, refund or free repair must not be guaranteed before human support confirms eligibility.",
+      "claims": [
+        "For a verified manufacturing defect within the warranty period, human support may authorize a free repair or replacement after inspection.",
+        "A replacement, refund or free repair must not be guaranteed before human support confirms eligibility."
+      ],
+      "facts": {},
+      "score": 0.0085
+    },
+    {
+      "id": "AuraBrew_Manual.pdf::p.3",
+      "source": "AuraBrew_Manual.pdf",
+      "location": "p.3",
+      "topic": "factory reset",
+      "text": "Hold the Reset button for 5 seconds until the display flashes.",
+      "claims": [
+        "Hold the Reset button for 5 seconds until the display flashes."
+      ],
+      "facts": {
+        "reset_hold_seconds": "5"
+      },
+      "score": 0.0067
+    },
+    {
+      "id": "AuraBrew_FAQ.md::Section 2.1",
+      "source": "AuraBrew_FAQ.md",
+      "location": "Section 2.1",
+      "topic": "factory reset",
+      "text": "Hold the Reset button for 10 seconds until the display flashes.",
+      "claims": [
+        "Hold the Reset button for 10 seconds until the display flashes."
+      ],
+      "facts": {
+        "reset_hold_seconds": "10"
+      },
+      "score": 0.0066
+    },
+    {
+      "id": "Warranty_Policy.md::Section 1.1",
+      "source": "Warranty_Policy.md",
+      "location": "Section 1.1",
+      "topic": "warranty",
+      "text": "The limited warranty lasts 12 months from the original purchase date with valid proof of purchase. Warranty eligibility must be confirmed by human support before any remedy is authorized.",
+      "claims": [
+        "The limited warranty lasts 12 months from the original purchase date with valid proof of purchase.",
+        "Warranty eligibility must be confirmed by human support before any remedy is authorized."
+      ],
+      "facts": {
+        "warranty_months": "12"
+      },
+      "score": 0.0064
+    }
+  ],
+  "draft_answer": [
+    {
+      "text": "Switch the machine off and allow it to cool before checking the water tank.",
+      "source_id": "AuraBrew_Manual.pdf::p.1"
+    },
+    {
+      "text": "Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly.",
+      "source_id": "AuraBrew_Manual.pdf::p.1"
+    },
+    {
+      "text": "Turn the machine on and run the rinse cycle using the Rinse button.",
+      "source_id": "AuraBrew_Manual.pdf::p.1"
+    }
+  ],
+  "reviewer_findings": [
+    {
+      "revision": 0,
+      "verdict": "approved",
+      "findings": [
+        {
+          "claim": "Switch the machine off and allow it to cool before checking the water tank.",
+          "citation": "[AuraBrew_Manual.pdf, p.1]",
+          "verdict": "pass",
+          "reason": "Exact citation verified; no unauthorized remedy promise."
+        },
+        {
+          "claim": "Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly.",
+          "citation": "[AuraBrew_Manual.pdf, p.1]",
+          "verdict": "pass",
+          "reason": "Exact citation verified; no unauthorized remedy promise."
+        },
+        {
+          "claim": "Turn the machine on and run the rinse cycle using the Rinse button.",
+          "citation": "[AuraBrew_Manual.pdf, p.1]",
+          "verdict": "pass",
+          "reason": "Exact citation verified; no unauthorized remedy promise."
+        }
+      ],
+      "draft": [
+        {
+          "text": "Switch the machine off and allow it to cool before checking the water tank.",
+          "source_id": "AuraBrew_Manual.pdf::p.1"
+        },
+        {
+          "text": "Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly.",
+          "source_id": "AuraBrew_Manual.pdf::p.1"
+        },
+        {
+          "text": "Turn the machine on and run the rinse cycle using the Rinse button.",
+          "source_id": "AuraBrew_Manual.pdf::p.1"
+        }
+      ]
+    }
+  ],
+  "revision_count": 0,
+  "status": "answered",
+  "final_answer": "- Switch the machine off and allow it to cool before checking the water tank. [AuraBrew_Manual.pdf, p.1]\n\n- Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly. [AuraBrew_Manual.pdf, p.1]\n\n- Turn the machine on and run the rinse cycle using the Rinse button. [AuraBrew_Manual.pdf, p.1]",
+  "trace": [
+    {
+      "agent": "Triage Agent",
+      "revision": 0,
+      "output": {
+        "category": "hardware",
+        "model": "AuraBrew X2",
+        "symptoms": "My AuraBrew X2 has no water flow, coffee is not dispensing. What should I do?",
+        "purchase_date": null,
+        "remedy_requested": false,
+        "accidental_damage": false
+      }
+    },
+    {
+      "agent": "Knowledge retrieval",
+      "revision": 0,
+      "output": {
+        "threshold": 0.2,
+        "results": [
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.1]",
+            "score": 0.4895
+          },
+          {
+            "citation": "[Warranty_Policy.md, Section 3.1]",
+            "score": 0.0085
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.3]",
+            "score": 0.0067
+          },
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 2.1]",
+            "score": 0.0066
+          },
+          {
+            "citation": "[Warranty_Policy.md, Section 1.1]",
+            "score": 0.0064
+          }
+        ],
+        "conflicts": [],
+        "issue": ""
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "revision": 0,
+      "output": {
+        "draft": [
+          {
+            "text": "Switch the machine off and allow it to cool before checking the water tank.",
+            "source_id": "AuraBrew_Manual.pdf::p.1"
+          },
+          {
+            "text": "Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly.",
+            "source_id": "AuraBrew_Manual.pdf::p.1"
+          },
+          {
+            "text": "Turn the machine on and run the rinse cycle using the Rinse button.",
+            "source_id": "AuraBrew_Manual.pdf::p.1"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "Policy Reviewer Agent",
+      "revision": 0,
+      "output": {
+        "revision": 0,
+        "verdict": "approved",
+        "findings": [
+          {
+            "claim": "Switch the machine off and allow it to cool before checking the water tank.",
+            "citation": "[AuraBrew_Manual.pdf, p.1]",
+            "verdict": "pass",
+            "reason": "Exact citation verified; no unauthorized remedy promise."
+          },
+          {
+            "claim": "Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly.",
+            "citation": "[AuraBrew_Manual.pdf, p.1]",
+            "verdict": "pass",
+            "reason": "Exact citation verified; no unauthorized remedy promise."
+          },
+          {
+            "claim": "Turn the machine on and run the rinse cycle using the Rinse button.",
+            "citation": "[AuraBrew_Manual.pdf, p.1]",
+            "verdict": "pass",
+            "reason": "Exact citation verified; no unauthorized remedy promise."
+          }
+        ],
+        "draft": [
+          {
+            "text": "Switch the machine off and allow it to cool before checking the water tank.",
+            "source_id": "AuraBrew_Manual.pdf::p.1"
+          },
+          {
+            "text": "Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly.",
+            "source_id": "AuraBrew_Manual.pdf::p.1"
+          },
+          {
+            "text": "Turn the machine on and run the rinse cycle using the Rinse button.",
+            "source_id": "AuraBrew_Manual.pdf::p.1"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "Final response",
+      "revision": 0,
+      "output": {
+        "status": "answered",
+        "answer": "- Switch the machine off and allow it to cool before checking the water tank. [AuraBrew_Manual.pdf, p.1]\n\n- Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly. [AuraBrew_Manual.pdf, p.1]\n\n- Turn the machine on and run the rinse cycle using the Rinse button. [AuraBrew_Manual.pdf, p.1]"
+      }
+    }
+  ],
+  "evidence_issue": "",
+  "conflicts": [],
+  "human_summary": {},
+  "backend": "numpy-diagnostic",
+  "model_mode": "offline",
+  "orchestration": "Python diagnostic (LangGraph unavailable)"
+}

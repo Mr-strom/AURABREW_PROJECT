@@ -1,0 +1,16 @@
+services:
+  aurabrew:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      VECTOR_BACKEND: faiss
+      REQUIRE_LANGGRAPH: "true"
+    volumes:
+      - vector_data:/app/data/vector_db
+volumes:
+  vector_data:
+

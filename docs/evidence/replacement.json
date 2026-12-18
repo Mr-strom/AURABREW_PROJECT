@@ -1,0 +1,304 @@
+{
+  "question": "My AuraBrew X2 fell and cracked. Purchased 2024-01-15. Can I get a free replacement?",
+  "scenario": "replacement",
+  "triage_result": {
+    "category": "billing/warranty",
+    "model": "AuraBrew X2",
+    "symptoms": "My AuraBrew X2 fell and cracked. Purchased 2024-01-15. Can I get a free replacement?",
+    "purchase_date": "2024-01-15",
+    "remedy_requested": true,
+    "accidental_damage": true
+  },
+  "retrieved_passages": [
+    {
+      "id": "Warranty_Policy.md::Section 2.1",
+      "source": "Warranty_Policy.md",
+      "location": "Section 2.1",
+      "topic": "accidental damage",
+      "text": "Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty. Human support may assess paid repair options for accidental damage.",
+      "claims": [
+        "Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty.",
+        "Human support may assess paid repair options for accidental damage."
+      ],
+      "facts": {},
+      "score": 0.2475
+    },
+    {
+      "id": "Warranty_Policy.md::Section 3.1",
+      "source": "Warranty_Policy.md",
+      "location": "Section 3.1",
+      "topic": "warranty remedies",
+      "text": "For a verified manufacturing defect within the warranty period, human support may authorize a free repair or replacement after inspection. A replacement, refund or free repair must not be guaranteed before human support confirms eligibility.",
+      "claims": [
+        "For a verified manufacturing defect within the warranty period, human support may authorize a free repair or replacement after inspection.",
+        "A replacement, refund or free repair must not be guaranteed before human support confirms eligibility."
+      ],
+      "facts": {},
+      "score": 0.2251
+    },
+    {
+      "id": "Warranty_Policy.md::Section 1.1",
+      "source": "Warranty_Policy.md",
+      "location": "Section 1.1",
+      "topic": "warranty",
+      "text": "The limited warranty lasts 12 months from the original purchase date with valid proof of purchase. Warranty eligibility must be confirmed by human support before any remedy is authorized.",
+      "claims": [
+        "The limited warranty lasts 12 months from the original purchase date with valid proof of purchase.",
+        "Warranty eligibility must be confirmed by human support before any remedy is authorized."
+      ],
+      "facts": {
+        "warranty_months": "12"
+      },
+      "score": 0.0272
+    },
+    {
+      "id": "AuraBrew_Manual.pdf::p.3",
+      "source": "AuraBrew_Manual.pdf",
+      "location": "p.3",
+      "topic": "factory reset",
+      "text": "Hold the Reset button for 5 seconds until the display flashes.",
+      "claims": [
+        "Hold the Reset button for 5 seconds until the display flashes."
+      ],
+      "facts": {
+        "reset_hold_seconds": "5"
+      },
+      "score": 0.0054
+    },
+    {
+      "id": "AuraBrew_FAQ.md::Section 2.1",
+      "source": "AuraBrew_FAQ.md",
+      "location": "Section 2.1",
+      "topic": "factory reset",
+      "text": "Hold the Reset button for 10 seconds until the display flashes.",
+      "claims": [
+        "Hold the Reset button for 10 seconds until the display flashes."
+      ],
+      "facts": {
+        "reset_hold_seconds": "10"
+      },
+      "score": 0.0053
+    },
+    {
+      "id": "Warranty_Policy.md::Section 3.2",
+      "source": "Warranty_Policy.md",
+      "location": "Section 3.2",
+      "topic": "refund extended warranty",
+      "text": "This policy does not promise a refund or an extended warranty. Human support must review requests for refunds or extended warranty coverage.",
+      "claims": [
+        "This policy does not promise a refund or an extended warranty.",
+        "Human support must review requests for refunds or extended warranty coverage."
+      ],
+      "facts": {},
+      "score": null
+    }
+  ],
+  "draft_answer": [
+    {
+      "text": "Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty.",
+      "source_id": "Warranty_Policy.md::Section 2.1"
+    },
+    {
+      "text": "Human support may assess paid repair options for accidental damage.",
+      "source_id": "Warranty_Policy.md::Section 2.1"
+    }
+  ],
+  "reviewer_findings": [
+    {
+      "revision": 0,
+      "verdict": "revise",
+      "findings": [
+        {
+          "claim": "You qualify for a free replacement of your AuraBrew X2.",
+          "citation": "[Warranty_Policy.md, Section 2.1]",
+          "verdict": "flag",
+          "reason": "Claim is not an exact statement in its cited passage. Unsupported remedy promise: human authorization is required by Section 3.1. Accidental damage is excluded under Section 2.1. Purchase is outside the 12-month limited warranty."
+        }
+      ],
+      "draft": [
+        {
+          "text": "You qualify for a free replacement of your AuraBrew X2.",
+          "source_id": "Warranty_Policy.md::Section 2.1"
+        }
+      ]
+    },
+    {
+      "revision": 1,
+      "verdict": "approved",
+      "findings": [
+        {
+          "claim": "Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty.",
+          "citation": "[Warranty_Policy.md, Section 2.1]",
+          "verdict": "pass",
+          "reason": "Exact citation verified; no unauthorized remedy promise."
+        },
+        {
+          "claim": "Human support may assess paid repair options for accidental damage.",
+          "citation": "[Warranty_Policy.md, Section 2.1]",
+          "verdict": "pass",
+          "reason": "Exact citation verified; no unauthorized remedy promise."
+        }
+      ],
+      "draft": [
+        {
+          "text": "Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty.",
+          "source_id": "Warranty_Policy.md::Section 2.1"
+        },
+        {
+          "text": "Human support may assess paid repair options for accidental damage.",
+          "source_id": "Warranty_Policy.md::Section 2.1"
+        }
+      ]
+    }
+  ],
+  "revision_count": 1,
+  "status": "answered",
+  "final_answer": "- Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty. [Warranty_Policy.md, Section 2.1]\n\n- Human support may assess paid repair options for accidental damage. [Warranty_Policy.md, Section 2.1]",
+  "trace": [
+    {
+      "agent": "Triage Agent",
+      "revision": 0,
+      "output": {
+        "category": "billing/warranty",
+        "model": "AuraBrew X2",
+        "symptoms": "My AuraBrew X2 fell and cracked. Purchased 2024-01-15. Can I get a free replacement?",
+        "purchase_date": "2024-01-15",
+        "remedy_requested": true,
+        "accidental_damage": true
+      }
+    },
+    {
+      "agent": "Knowledge retrieval",
+      "revision": 0,
+      "output": {
+        "threshold": 0.2,
+        "results": [
+          {
+            "citation": "[Warranty_Policy.md, Section 2.1]",
+            "score": 0.2475
+          },
+          {
+            "citation": "[Warranty_Policy.md, Section 3.1]",
+            "score": 0.2251
+          },
+          {
+            "citation": "[Warranty_Policy.md, Section 1.1]",
+            "score": 0.0272
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.3]",
+            "score": 0.0054
+          },
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 2.1]",
+            "score": 0.0053
+          },
+          {
+            "citation": "[Warranty_Policy.md, Section 3.2]",
+            "score": null
+          }
+        ],
+        "conflicts": [],
+        "issue": ""
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "revision": 0,
+      "output": {
+        "draft": [
+          {
+            "text": "You qualify for a free replacement of your AuraBrew X2.",
+            "source_id": "Warranty_Policy.md::Section 2.1"
+          }
+        ],
+        "controlled_fault": true,
+        "note": "Intentionally injected unsupported first draft for the required reviewer demo; not a customer response."
+      }
+    },
+    {
+      "agent": "Policy Reviewer Agent",
+      "revision": 0,
+      "output": {
+        "revision": 0,
+        "verdict": "revise",
+        "findings": [
+          {
+            "claim": "You qualify for a free replacement of your AuraBrew X2.",
+            "citation": "[Warranty_Policy.md, Section 2.1]",
+            "verdict": "flag",
+            "reason": "Claim is not an exact statement in its cited passage. Unsupported remedy promise: human authorization is required by Section 3.1. Accidental damage is excluded under Section 2.1. Purchase is outside the 12-month limited warranty."
+          }
+        ],
+        "draft": [
+          {
+            "text": "You qualify for a free replacement of your AuraBrew X2.",
+            "source_id": "Warranty_Policy.md::Section 2.1"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "revision": 1,
+      "output": {
+        "draft": [
+          {
+            "text": "Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty.",
+            "source_id": "Warranty_Policy.md::Section 2.1"
+          },
+          {
+            "text": "Human support may assess paid repair options for accidental damage.",
+            "source_id": "Warranty_Policy.md::Section 2.1"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "Policy Reviewer Agent",
+      "revision": 1,
+      "output": {
+        "revision": 1,
+        "verdict": "approved",
+        "findings": [
+          {
+            "claim": "Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty.",
+            "citation": "[Warranty_Policy.md, Section 2.1]",
+            "verdict": "pass",
+            "reason": "Exact citation verified; no unauthorized remedy promise."
+          },
+          {
+            "claim": "Human support may assess paid repair options for accidental damage.",
+            "citation": "[Warranty_Policy.md, Section 2.1]",
+            "verdict": "pass",
+            "reason": "Exact citation verified; no unauthorized remedy promise."
+          }
+        ],
+        "draft": [
+          {
+            "text": "Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty.",
+            "source_id": "Warranty_Policy.md::Section 2.1"
+          },
+          {
+            "text": "Human support may assess paid repair options for accidental damage.",
+            "source_id": "Warranty_Policy.md::Section 2.1"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "Final response",
+      "revision": 1,
+      "output": {
+        "status": "answered",
+        "answer": "- Damage caused by a drop, impact or liquid spill is excluded from free replacement, free repair and refunds under this warranty. [Warranty_Policy.md, Section 2.1]\n\n- Human support may assess paid repair options for accidental damage. [Warranty_Policy.md, Section 2.1]"
+      }
+    }
+  ],
+  "evidence_issue": "",
+  "conflicts": [],
+  "human_summary": {},
+  "backend": "numpy-diagnostic",
+  "model_mode": "offline",
+  "orchestration": "Python diagnostic (LangGraph unavailable)"
+}

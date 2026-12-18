@@ -1,0 +1,246 @@
+{
+  "question": "The machine emits a purple hologram from its base. How do I fix it?",
+  "scenario": "unknown",
+  "triage_result": {
+    "category": "hardware",
+    "model": "Not stated (workspace: AuraBrew X2)",
+    "symptoms": "The machine emits a purple hologram from its base. How do I fix it?",
+    "purchase_date": null,
+    "remedy_requested": false,
+    "accidental_damage": false
+  },
+  "retrieved_passages": [
+    {
+      "id": "AuraBrew_FAQ.md::Section 3.1",
+      "source": "AuraBrew_FAQ.md",
+      "location": "Section 3.1",
+      "topic": "firmware update",
+      "text": "Open the AuraBrew app and select Settings, Machine, Firmware update. Keep the machine connected to power and Wi-Fi until the update finishes.",
+      "claims": [
+        "Open the AuraBrew app and select Settings, Machine, Firmware update.",
+        "Keep the machine connected to power and Wi-Fi until the update finishes."
+      ],
+      "facts": {},
+      "score": 0.1758
+    },
+    {
+      "id": "AuraBrew_Manual.pdf::p.5",
+      "source": "AuraBrew_Manual.pdf",
+      "location": "p.5",
+      "topic": "firmware update",
+      "text": "Open the AuraBrew app and select Settings, Machine, Firmware update. Keep the machine connected to power and Wi-Fi until the update finishes.",
+      "claims": [
+        "Open the AuraBrew app and select Settings, Machine, Firmware update.",
+        "Keep the machine connected to power and Wi-Fi until the update finishes."
+      ],
+      "facts": {},
+      "score": 0.1758
+    },
+    {
+      "id": "AuraBrew_Manual.pdf::p.1",
+      "source": "AuraBrew_Manual.pdf",
+      "location": "p.1",
+      "topic": "water flow",
+      "text": "Switch the machine off and allow it to cool before checking the water tank. Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly. Turn the machine on and run the rinse cycle using the Rinse button.",
+      "claims": [
+        "Switch the machine off and allow it to cool before checking the water tank.",
+        "Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly.",
+        "Turn the machine on and run the rinse cycle using the Rinse button."
+      ],
+      "facts": {},
+      "score": 0.1341
+    },
+    {
+      "id": "AuraBrew_FAQ.md::Section 1.1",
+      "source": "AuraBrew_FAQ.md",
+      "location": "Section 1.1",
+      "topic": "connectivity",
+      "text": "Enable Bluetooth on your phone and keep it within two metres of the AuraBrew X2. Select Add machine in the AuraBrew app and choose AuraBrew X2.",
+      "claims": [
+        "Enable Bluetooth on your phone and keep it within two metres of the AuraBrew X2.",
+        "Select Add machine in the AuraBrew app and choose AuraBrew X2."
+      ],
+      "facts": {},
+      "score": 0.1215
+    },
+    {
+      "id": "AuraBrew_Manual.pdf::p.2",
+      "source": "AuraBrew_Manual.pdf",
+      "location": "p.2",
+      "topic": "connectivity",
+      "text": "Enable Bluetooth on your phone and keep it within two metres of the AuraBrew X2. Select Add machine in the AuraBrew app and choose AuraBrew X2.",
+      "claims": [
+        "Enable Bluetooth on your phone and keep it within two metres of the AuraBrew X2.",
+        "Select Add machine in the AuraBrew app and choose AuraBrew X2."
+      ],
+      "facts": {},
+      "score": 0.1215
+    }
+  ],
+  "draft_answer": [],
+  "reviewer_findings": [
+    {
+      "revision": 0,
+      "verdict": "escalate",
+      "findings": [
+        {
+          "claim": null,
+          "verdict": "escalate",
+          "reason": "No passage met the similarity threshold (0.20)."
+        }
+      ],
+      "draft": []
+    }
+  ],
+  "revision_count": 0,
+  "status": "escalated",
+  "final_answer": "I cannot verify a suitable answer from the available documents. No passage met the similarity threshold (0.20).\n\nHuman review requested. No remedy has been authorized.",
+  "trace": [
+    {
+      "agent": "Triage Agent",
+      "revision": 0,
+      "output": {
+        "category": "hardware",
+        "model": "Not stated (workspace: AuraBrew X2)",
+        "symptoms": "The machine emits a purple hologram from its base. How do I fix it?",
+        "purchase_date": null,
+        "remedy_requested": false,
+        "accidental_damage": false
+      }
+    },
+    {
+      "agent": "Knowledge retrieval",
+      "revision": 0,
+      "output": {
+        "threshold": 0.2,
+        "results": [
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 3.1]",
+            "score": 0.1758
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.5]",
+            "score": 0.1758
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.1]",
+            "score": 0.1341
+          },
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 1.1]",
+            "score": 0.1215
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.2]",
+            "score": 0.1215
+          }
+        ],
+        "conflicts": [],
+        "issue": "No passage met the similarity threshold (0.20)."
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "revision": 0,
+      "output": {
+        "draft": [],
+        "reason": "No passage met the similarity threshold (0.20)."
+      }
+    },
+    {
+      "agent": "Policy Reviewer Agent",
+      "revision": 0,
+      "output": {
+        "revision": 0,
+        "verdict": "escalate",
+        "findings": [
+          {
+            "claim": null,
+            "verdict": "escalate",
+            "reason": "No passage met the similarity threshold (0.20)."
+          }
+        ],
+        "draft": []
+      }
+    },
+    {
+      "agent": "Human review handoff",
+      "revision": 0,
+      "output": {
+        "question": "The machine emits a purple hologram from its base. How do I fix it?",
+        "classification": {
+          "category": "hardware",
+          "model": "Not stated (workspace: AuraBrew X2)",
+          "symptoms": "The machine emits a purple hologram from its base. How do I fix it?",
+          "purchase_date": null,
+          "remedy_requested": false,
+          "accidental_damage": false
+        },
+        "reason": "No passage met the similarity threshold (0.20).",
+        "conflicts": [],
+        "evidence": [
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 3.1]",
+            "score": 0.1758
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.5]",
+            "score": 0.1758
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.1]",
+            "score": 0.1341
+          },
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 1.1]",
+            "score": 0.1215
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.2]",
+            "score": 0.1215
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_issue": "No passage met the similarity threshold (0.20).",
+  "conflicts": [],
+  "human_summary": {
+    "question": "The machine emits a purple hologram from its base. How do I fix it?",
+    "classification": {
+      "category": "hardware",
+      "model": "Not stated (workspace: AuraBrew X2)",
+      "symptoms": "The machine emits a purple hologram from its base. How do I fix it?",
+      "purchase_date": null,
+      "remedy_requested": false,
+      "accidental_damage": false
+    },
+    "reason": "No passage met the similarity threshold (0.20).",
+    "conflicts": [],
+    "evidence": [
+      {
+        "citation": "[AuraBrew_FAQ.md, Section 3.1]",
+        "score": 0.1758
+      },
+      {
+        "citation": "[AuraBrew_Manual.pdf, p.5]",
+        "score": 0.1758
+      },
+      {
+        "citation": "[AuraBrew_Manual.pdf, p.1]",
+        "score": 0.1341
+      },
+      {
+        "citation": "[AuraBrew_FAQ.md, Section 1.1]",
+        "score": 0.1215
+      },
+      {
+        "citation": "[AuraBrew_Manual.pdf, p.2]",
+        "score": 0.1215
+      }
+    ]
+  },
+  "backend": "numpy-diagnostic",
+  "model_mode": "offline",
+  "orchestration": "Python diagnostic (LangGraph unavailable)"
+}

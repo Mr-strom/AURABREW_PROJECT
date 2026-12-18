@@ -1,0 +1,300 @@
+{
+  "question": "How do I factory reset the machine?",
+  "scenario": "conflict",
+  "triage_result": {
+    "category": "software",
+    "model": "Not stated (workspace: AuraBrew X2)",
+    "symptoms": "How do I factory reset the machine?",
+    "purchase_date": null,
+    "remedy_requested": false,
+    "accidental_damage": false
+  },
+  "retrieved_passages": [
+    {
+      "id": "AuraBrew_Manual.pdf::p.3",
+      "source": "AuraBrew_Manual.pdf",
+      "location": "p.3",
+      "topic": "factory reset",
+      "text": "Hold the Reset button for 5 seconds until the display flashes.",
+      "claims": [
+        "Hold the Reset button for 5 seconds until the display flashes."
+      ],
+      "facts": {
+        "reset_hold_seconds": "5"
+      },
+      "score": 0.6669
+    },
+    {
+      "id": "AuraBrew_FAQ.md::Section 2.1",
+      "source": "AuraBrew_FAQ.md",
+      "location": "Section 2.1",
+      "topic": "factory reset",
+      "text": "Hold the Reset button for 10 seconds until the display flashes.",
+      "claims": [
+        "Hold the Reset button for 10 seconds until the display flashes."
+      ],
+      "facts": {
+        "reset_hold_seconds": "10"
+      },
+      "score": 0.6405
+    },
+    {
+      "id": "AuraBrew_FAQ.md::Section 3.1",
+      "source": "AuraBrew_FAQ.md",
+      "location": "Section 3.1",
+      "topic": "firmware update",
+      "text": "Open the AuraBrew app and select Settings, Machine, Firmware update. Keep the machine connected to power and Wi-Fi until the update finishes.",
+      "claims": [
+        "Open the AuraBrew app and select Settings, Machine, Firmware update.",
+        "Keep the machine connected to power and Wi-Fi until the update finishes."
+      ],
+      "facts": {},
+      "score": 0.0745
+    },
+    {
+      "id": "AuraBrew_Manual.pdf::p.5",
+      "source": "AuraBrew_Manual.pdf",
+      "location": "p.5",
+      "topic": "firmware update",
+      "text": "Open the AuraBrew app and select Settings, Machine, Firmware update. Keep the machine connected to power and Wi-Fi until the update finishes.",
+      "claims": [
+        "Open the AuraBrew app and select Settings, Machine, Firmware update.",
+        "Keep the machine connected to power and Wi-Fi until the update finishes."
+      ],
+      "facts": {},
+      "score": 0.0745
+    },
+    {
+      "id": "AuraBrew_Manual.pdf::p.1",
+      "source": "AuraBrew_Manual.pdf",
+      "location": "p.1",
+      "topic": "water flow",
+      "text": "Switch the machine off and allow it to cool before checking the water tank. Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly. Turn the machine on and run the rinse cycle using the Rinse button.",
+      "claims": [
+        "Switch the machine off and allow it to cool before checking the water tank.",
+        "Remove the water tank, fill it with fresh water to the MAX line, and reseat it firmly.",
+        "Turn the machine on and run the rinse cycle using the Rinse button."
+      ],
+      "facts": {},
+      "score": 0.0633
+    }
+  ],
+  "draft_answer": [],
+  "reviewer_findings": [
+    {
+      "revision": 0,
+      "verdict": "escalate",
+      "findings": [
+        {
+          "claim": null,
+          "verdict": "escalate",
+          "reason": "Relevant documents disagree; a human must confirm the correct procedure."
+        }
+      ],
+      "draft": []
+    }
+  ],
+  "revision_count": 0,
+  "status": "escalated",
+  "final_answer": "I cannot verify a suitable answer from the available documents. Relevant documents disagree; a human must confirm the correct procedure.\n\nConflicting evidence: 5 seconds: [AuraBrew_Manual.pdf, p.3]; 10 seconds: [AuraBrew_FAQ.md, Section 2.1]\n\nHuman review requested. No remedy has been authorized.",
+  "trace": [
+    {
+      "agent": "Triage Agent",
+      "revision": 0,
+      "output": {
+        "category": "software",
+        "model": "Not stated (workspace: AuraBrew X2)",
+        "symptoms": "How do I factory reset the machine?",
+        "purchase_date": null,
+        "remedy_requested": false,
+        "accidental_damage": false
+      }
+    },
+    {
+      "agent": "Knowledge retrieval",
+      "revision": 0,
+      "output": {
+        "threshold": 0.2,
+        "results": [
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.3]",
+            "score": 0.6669
+          },
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 2.1]",
+            "score": 0.6405
+          },
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 3.1]",
+            "score": 0.0745
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.5]",
+            "score": 0.0745
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.1]",
+            "score": 0.0633
+          }
+        ],
+        "conflicts": [
+          {
+            "topic": "factory reset",
+            "fact": "reset_hold_seconds",
+            "values": {
+              "5": [
+                "[AuraBrew_Manual.pdf, p.3]"
+              ],
+              "10": [
+                "[AuraBrew_FAQ.md, Section 2.1]"
+              ]
+            }
+          }
+        ],
+        "issue": "Relevant documents disagree; a human must confirm the correct procedure."
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "revision": 0,
+      "output": {
+        "draft": [],
+        "reason": "Relevant documents disagree; a human must confirm the correct procedure."
+      }
+    },
+    {
+      "agent": "Policy Reviewer Agent",
+      "revision": 0,
+      "output": {
+        "revision": 0,
+        "verdict": "escalate",
+        "findings": [
+          {
+            "claim": null,
+            "verdict": "escalate",
+            "reason": "Relevant documents disagree; a human must confirm the correct procedure."
+          }
+        ],
+        "draft": []
+      }
+    },
+    {
+      "agent": "Human review handoff",
+      "revision": 0,
+      "output": {
+        "question": "How do I factory reset the machine?",
+        "classification": {
+          "category": "software",
+          "model": "Not stated (workspace: AuraBrew X2)",
+          "symptoms": "How do I factory reset the machine?",
+          "purchase_date": null,
+          "remedy_requested": false,
+          "accidental_damage": false
+        },
+        "reason": "Relevant documents disagree; a human must confirm the correct procedure.",
+        "conflicts": [
+          {
+            "topic": "factory reset",
+            "fact": "reset_hold_seconds",
+            "values": {
+              "5": [
+                "[AuraBrew_Manual.pdf, p.3]"
+              ],
+              "10": [
+                "[AuraBrew_FAQ.md, Section 2.1]"
+              ]
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.3]",
+            "score": 0.6669
+          },
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 2.1]",
+            "score": 0.6405
+          },
+          {
+            "citation": "[AuraBrew_FAQ.md, Section 3.1]",
+            "score": 0.0745
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.5]",
+            "score": 0.0745
+          },
+          {
+            "citation": "[AuraBrew_Manual.pdf, p.1]",
+            "score": 0.0633
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_issue": "Relevant documents disagree; a human must confirm the correct procedure.",
+  "conflicts": [
+    {
+      "topic": "factory reset",
+      "fact": "reset_hold_seconds",
+      "values": {
+        "5": [
+          "[AuraBrew_Manual.pdf, p.3]"
+        ],
+        "10": [
+          "[AuraBrew_FAQ.md, Section 2.1]"
+        ]
+      }
+    }
+  ],
+  "human_summary": {
+    "question": "How do I factory reset the machine?",
+    "classification": {
+      "category": "software",
+      "model": "Not stated (workspace: AuraBrew X2)",
+      "symptoms": "How do I factory reset the machine?",
+      "purchase_date": null,
+      "remedy_requested": false,
+      "accidental_damage": false
+    },
+    "reason": "Relevant documents disagree; a human must confirm the correct procedure.",
+    "conflicts": [
+      {
+        "topic": "factory reset",
+        "fact": "reset_hold_seconds",
+        "values": {
+          "5": [
+            "[AuraBrew_Manual.pdf, p.3]"
+          ],
+          "10": [
+            "[AuraBrew_FAQ.md, Section 2.1]"
+          ]
+        }
+      }
+    ],
+    "evidence": [
+      {
+        "citation": "[AuraBrew_Manual.pdf, p.3]",
+        "score": 0.6669
+      },
+      {
+        "citation": "[AuraBrew_FAQ.md, Section 2.1]",
+        "score": 0.6405
+      },
+      {
+        "citation": "[AuraBrew_FAQ.md, Section 3.1]",
+        "score": 0.0745
+      },
+      {
+        "citation": "[AuraBrew_Manual.pdf, p.5]",
+        "score": 0.0745
+      },
+      {
+        "citation": "[AuraBrew_Manual.pdf, p.1]",
+        "score": 0.0633
+      }
+    ]
+  },
+  "backend": "numpy-diagnostic",
+  "model_mode": "offline",
+  "orchestration": "Python diagnostic (LangGraph unavailable)"
+}

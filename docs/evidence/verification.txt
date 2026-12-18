@@ -1,0 +1,26 @@
+Verification run (local restricted environment)
+==============================================
+pytest: 11 passed, 2 skipped
+Skipped: test_required_faiss, test_required_langgraph (missing packages)
+Actual vector backend: numpy-diagnostic
+Actual orchestration: Python diagnostic (LangGraph unavailable)
+Actual model mode: offline local rules
+
+Scenario       Final status   Revisions   Review verdicts
+clean          answered       0           approved
+replacement    answered       1           revise, approved
+unknown        escalated      0           escalate
+conflict       escalated      0           escalate
+
+Streamlit AppTest:
+Initial UI loaded; buttons: Analyze issue, Run demo, Clear
+UI clean answered revisions 0 trace 5
+UI replacement answered revisions 1 trace 7
+UI unknown escalated revisions 0 trace 5
+UI conflict escalated revisions 0 trace 5
+
+Python compileall: passed
+Docker Compose config: passed
+Docker image build/run: not verified; Docker API unavailable
+Browser screenshots: not captured; localhost connection timed out
+Live LLM: not verified; no configured key

@@ -1,0 +1,10 @@
+flowchart LR
+  A([Question]) --> B[Triage Agent]
+  B --> C[FAISS RAG retrieval]
+  D[(Manual, FAQ, warranty)] --> C
+  C --> E[Troubleshooting Agent]
+  E --> F{Policy Reviewer}
+  F -->|Approved| G([Cited answer])
+  F -->|Unsupported and revisions < 2| H[Increment revision]
+  H --> E
+  F -->|Weak, missing, conflicting or exhausted| I([Human review])
